@@ -1,1 +1,5 @@
-# Python-Analysis-Project-Series
+# Customer Trends Analysis
+
+## Problem Statement
+
+###  
