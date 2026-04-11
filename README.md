@@ -7,3 +7,11 @@
 #### I've been tasked with analysing the company's consumer behaviour dataset to answer the following overarching business question:
 
 #### *How can the company leverage consumer shopping data to identify trends, improve customer engagement and optimise marketing and product stratagies*
+
+
+
+## Deliverables
+
+#### Data Preperation and Modelling (Python) - Clean and Transform raw datasets for analysis.
+
+#### Data Analysis (SQL) -
