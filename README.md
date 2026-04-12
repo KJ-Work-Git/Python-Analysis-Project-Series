@@ -1,21 +1,15 @@
-# Customer Trends Analysis
+# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
+This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
 
-## Problem Statement
+## 📌 Project Overview
+The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
 
-####  A Leading retail company wants to better understand it's customers shopping behaviour in order to improve sales , customer satisfaction, and long term loyalty. The management team has noticed changes in purchasing patterns across demographics, categories and sales channels (online vs offline). The yare particularly interested in uncovering which factors, such as discounts, reviews, seasons or payment preferences, drive consumer decisions and repeat purchases.
+✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
 
-#### I've been tasked with analysing the company's consumer behaviour dataset to answer the following overarching business question:
+✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
 
-#### *How can the company leverage consumer shopping data to identify trends, improve customer engagement and optimise marketing and product stratagies*
+✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+
+✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
 
 
-
-## Deliverables
-
-#### Data Preperation and Modelling (Python) - Clean and Transform raw datasets for analysis.
-
-#### Data Analysis (SQL) - Organise the Data into a structured format, simulate business transactions and run queries to extract insights to customer segments, loyalty and purchase drivers.
-
-#### Visualisation and Insights (Power BI) - Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
-
-#### Report and Presentation - Write a clear project report to summerise key findings and business recomendations. Prepare a presentation that visually communicates insights and actionable presentations to stakeholders.
