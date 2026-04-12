@@ -14,4 +14,8 @@
 
 #### Data Preperation and Modelling (Python) - Clean and Transform raw datasets for analysis.
 
-#### Data Analysis (SQL) -
+#### Data Analysis (SQL) - Organise the Data into a structured format, simulate business transactions and run queries to extract insights to customer segments, loyalty and purchase drivers.
+
+#### Visualisation and Insights (Power BI) - Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+
+#### Report and Presentation - Write a clear project report to summerise key findings and business recomendations. Prepare a presentation that visually communicates insights and actionable presentations to stakeholders.
